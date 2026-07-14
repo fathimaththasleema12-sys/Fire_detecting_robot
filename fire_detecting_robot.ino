@@ -1,4 +1,4 @@
-v#define ENA 10  // Left motor enable
+#define ENA 10  // Left motor enable
 #define IN1 9
 #define IN2 8
 #define ENB 5   // Right motor enable
